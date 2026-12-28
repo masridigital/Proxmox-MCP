@@ -35,7 +35,7 @@ classifiers = [
 dependencies = [
     # mcp 2.x removed the @app.list_tools()/@app.call_tool() decorator API used in server.py.
     "mcp>=1.30.0,<2",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "python-dotenv>=1.2.4",
     # Floors sit above known advisories: pyjwt 2.10.1 (CVE-2024-53861), starlette 0.49.1
     # (CVE-2025-54121, CVE-2025-62727). The exact, hashed versions live in uv.lock.
